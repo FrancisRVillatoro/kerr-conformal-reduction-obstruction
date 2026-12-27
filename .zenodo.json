@@ -1,0 +1,24 @@
+{
+  "title": "Verification scripts for \"An obstruction to the Kerr metric in conformal reductions of geodesic orbit spaces\"",
+  "upload_type": "software",
+  "version": "1.0",
+  "creators": [
+    {
+      "name": "Villatoro, Francisco R.",
+      "affiliation": "Escuela de Ingenierías Industriales, Universidad de Málaga",
+      "orcid": "0000-0003-4314-6213"
+    }
+  ],
+  "description": "Scripts that verify the explicit formulas of the article \"An obstruction to the Kerr metric in conformal reductions of geodesic orbit spaces\" by Francisco R. Villatoro and of its supplementary material, and that generate Figs. 2 and 3 of the article. The symbolic scripts derive from the Kerr metric the Hamiltonian, the null rays of constant latitude, the discriminant of the radial polynomial, the Gram matrix of two Jacobi fields along these rays, its invariants and the rational recovery of the radius, including the static and Euclidean cases. They also check the worked examples of the article, namely a helical quotient of Euclidean space, the two-dimensional black hole at finite level as a quotient of SL(2,R) x R, the subtracted Schwarzschild geometry as a reduction of AdS3 x S2 and a duality lemma, and the formulas of the supplementary material. An independent numerical test integrates a Kerr null ray of constant latitude from Hamilton's equations and compares finite-difference Jacobi fields with the closed expressions. The scripts require Python 3 with SymPy, NumPy, SciPy and Matplotlib.",
+  "license": "mit",
+  "keywords": [
+    "Kerr metric",
+    "Jacobi fields",
+    "semi-Riemannian submersions",
+    "geodesic orbit spaces",
+    "Kaluza-Klein reduction",
+    "gauged Wess-Zumino-Witten models",
+    "elliptic curves",
+    "computer algebra"
+  ]
+}
